@@ -1,0 +1,6 @@
+<resources>
+    <color name="ground">#EEF1F4</color>
+    <style name="Theme.Headroom" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/ground</item>
+    </style>
+</resources>
